@@ -6,7 +6,7 @@ My SQL problem solutions, written in Python with SQLite. Every query comes with 
 
 | # | Exercise | SQL concepts | Notebook |
 |---|----------|--------------|----------|
-| 01 | University database (students, courses, grades) | `SELECT`, `WHERE`, `ORDER BY`, `GROUP BY`, `COUNT`, `MIN`, subqueries, `JOIN`, `DISTINCT`, `NOT IN`, `HAVING`, `CASE` | [Open](exercises/01-university-database/university_database.ipynb) · [Run in Colab](https://colab.research.google.com/github/Amrok9/sql-practice/blob/main/exercises/01-university-database/university_database.ipynb) |
+| 01 | University database (students, courses, grades) | `SELECT`, `WHERE`, `ORDER BY`, `GROUP BY`, `COUNT`, `MIN`, subqueries, `JOIN`, `DISTINCT`, `NOT IN`, `HAVING`, `CASE` | [Open](exercises/SQL_Exercise.ipynb) · [Run in Colab](https://colab.research.google.com/github/Amrok9/sql-practice/blob/main/exercises/SQL_Exercise.ipynb) |
 
 ### 01 – University database
 
@@ -28,8 +28,7 @@ Three tables, `Student`, `Course`, and `Grade_Report`, and 10 questions that bui
 ```
 sql-practice/
 └── exercises/
-    └── 01-university-database/
-        └── university_database.ipynb
+    └── SQL_Exercise.ipynb
 ```
 
 ## How to run
